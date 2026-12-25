@@ -1,0 +1,13 @@
+
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "Simple Number Guessing Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
